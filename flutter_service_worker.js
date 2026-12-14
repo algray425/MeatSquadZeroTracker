@@ -3,11 +3,12 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"assets/AssetManifest.bin": "cb309ee1674f4f55b43d7cdd0506d1ac",
-"assets/AssetManifest.bin.json": "435dc60241bf22160e2fc4b7fb1d443a",
-"assets/AssetManifest.json": "d6eda46e3ba9f324698215145086fc7c",
+const RESOURCES = {"assets/AssetManifest.bin": "6ed36981bf1f0503654c86658a3d36a6",
+"assets/AssetManifest.bin.json": "146e8f760d232dd13bd850adae6bc6f2",
+"assets/AssetManifest.json": "8e8e38462cc23adb1467c9dce0844ba7",
 "assets/assets/images/league_manager.jpg": "2a339540669ca346ad946970a7f8e043",
 "assets/assets/images/scott_hanson.png": "835a7552e0039a4ba493a3db3f18db76",
+"assets/assets/images/suck-it-mime.gif": "1475956ae573291a9f7be04afa59a174",
 "assets/assets/images/wall_of_shame_1.png": "997427f2148cea65d599bbc49980c496",
 "assets/assets/images/wall_of_shame_2.png": "3b5d235540da29a59047b0595dbcb6e9",
 "assets/assets/images/wall_of_shame_3.png": "1d0f8fa12e83270a8ed80364f13d09bc",
@@ -19,7 +20,7 @@ const RESOURCES = {"assets/AssetManifest.bin": "cb309ee1674f4f55b43d7cdd0506d1ac
 "assets/assets/images/wall_of_shame_9.png": "039512de3ccab8e85852110c34773aeb",
 "assets/assets/json/players.json": "5123df01b625f4b3992120f0bed8168b",
 "assets/FontManifest.json": "dc3d03800ccca4601324923c0b1d6d57",
-"assets/fonts/MaterialIcons-Regular.otf": "572bcafd47b0883a8cc1854f278be7ec",
+"assets/fonts/MaterialIcons-Regular.otf": "c0ad29d56cfe3890223c02da3c6e0448",
 "assets/NOTICES": "e1ec39c6b4c431a0e6afb1cbd5779629",
 "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": "33b7d9392238c04c131b6ce224e13711",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
@@ -37,14 +38,14 @@ const RESOURCES = {"assets/AssetManifest.bin": "cb309ee1674f4f55b43d7cdd0506d1ac
 "canvaskit/skwasm_st.wasm": "56c3973560dfcbf28ce47cebe40f3206",
 "favicon.png": "5dcef449791fa27946b3d35ad8803796",
 "flutter.js": "76f08d47ff9f5715220992f993002504",
-"flutter_bootstrap.js": "835a4ce33f1ef4eada9253c5ecf94ad1",
+"flutter_bootstrap.js": "c95d8cf5a2941f437305b43e00ec0c2c",
 "icons/Icon-192.png": "ac9a721a12bbc803b44f645561ecb1e1",
 "icons/Icon-512.png": "96e752610906ba2a93c65f8abe1645f1",
 "icons/Icon-maskable-192.png": "c457ef57daa1d16f64b27b786ec2ea3c",
 "icons/Icon-maskable-512.png": "301a7604d45b3e739efc881eb04896ea",
 "index.html": "d3a25d35f6e7961b1afc021dfeed4225",
 "/": "d3a25d35f6e7961b1afc021dfeed4225",
-"main.dart.js": "d55fc9a0ec81ecda2086671b67f4c145",
+"main.dart.js": "05f4b4184a88b6516e82d48eaed5c373",
 "manifest.json": "5bc0c335bec64a300e98d77ef3fe1d02",
 "version.json": "dbf088a21921c3dbce0647248ac5eb05"};
 // The application shell files that are downloaded before a service worker can
